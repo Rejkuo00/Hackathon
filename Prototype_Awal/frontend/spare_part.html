@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart-PM | AI Spare Part Forecast</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            Smart-<span>PM</span>
+        </div>
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="index.html">Dashboard</a></li>
+            <li class="nav-item"><a href="registrasi.html">Registrasi Armada</a></li>
+            <li class="nav-item"><a href="work_order.html">Work Order</a></li>
+            <li class="nav-item active"><a href="spare_part.html">AI Forecast</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <header class="header">
+            <div>
+                <h1 style="color: var(--text-primary);">AI Spare Part Demand Forecast</h1>
+                <p>Prediksi kebutuhan gudang berdasarkan agregasi AI Risk Score armada</p>
+            </div>
+            <button class="btn btn-outline" style="font-weight: 600;">&lt; Juli 2026 &gt;</button>
+        </header>
+
+        <div class="banner-info">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+            <span style="color: #1e3a8a; font-weight: 500;">AI memprediksi 12 jenis spare part dibutuhkan bulan depan. Total estimasi: 47 item.</span>
+        </div>
+
+        <section class="glass-card">
+            <div class="table-container">
+                <table>
+                    <thead style="background-color: var(--bg-sidebar);">
+                        <tr>
+                            <th>Spare Part</th>
+                            <th>Spesifikasi</th>
+                            <th>Unit Membutuhkan</th>
+                            <th>Est. Kebutuhan</th>
+                            <th>Prioritas</th>
+                            <th>Sumber Prediksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="font-weight: 600;">Ban HD785-7</td>
+                            <td>29.5R25</td>
+                            <td>4 unit (DT-101, DT-102...)</td>
+                            <td style="font-weight: 600;">4 buah</td>
+                            <td><span class="badge badge-kritis" style="color:white; background-color:#ef4444;">TINGGI</span></td>
+                            <td style="color: var(--text-secondary);">AI Risk Score > 75%</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">Filter Hidrolik</td>
+                            <td>Komatsu HF-702</td>
+                            <td>7 unit</td>
+                            <td style="font-weight: 600;">7 buah</td>
+                            <td><span class="badge badge-waspada" style="color:white; background-color:#f59e0b;">SEDANG</span></td>
+                            <td style="color: var(--text-secondary);">AI Risk Score 40-75%</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">Oli Mesin 15W-40</td>
+                            <td>Shell Rimula R4</td>
+                            <td>9 unit</td>
+                            <td style="font-weight: 600;">90 liter</td>
+                            <td><span class="badge badge-waspada" style="color:white; background-color:#f59e0b;">SEDANG</span></td>
+                            <td style="color: var(--text-secondary);">Jadwal rutin</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">Fuel Filter</td>
+                            <td>Generic FF-501</td>
+                            <td>3 unit</td>
+                            <td style="font-weight: 600;">6 buah</td>
+                            <td><span class="badge badge-aman" style="color:white; background-color:#10b981;">RENDAH</span></td>
+                            <td style="color: var(--text-secondary);">AI Risk Score < 40%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div style="display: flex; gap: 1rem; margin-top: 2rem; justify-content: flex-end;">
+                <button class="btn btn-outline">Export PDF</button>
+                <button class="btn btn-primary">Kirim ke Tim Logistik</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

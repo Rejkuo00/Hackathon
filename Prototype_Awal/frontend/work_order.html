@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart-PM | Work Order & Lifespan Reset</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            Smart-<span>PM</span>
+        </div>
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="index.html">Dashboard</a></li>
+            <li class="nav-item"><a href="registrasi.html">Registrasi Armada</a></li>
+            <li class="nav-item active"><a href="work_order.html">Work Order</a></li>
+            <li class="nav-item"><a href="spare_part.html">AI Forecast</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <header class="header">
+            <div>
+                <h1>Work Order & Lifespan Reset</h1>
+                <p>Input hasil perbaikan dan reset siklus umur komponen secara otomatis</p>
+            </div>
+        </header>
+
+        <section style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem;">
+            <!-- Tabel WO -->
+            <div class="glass-card">
+                <h3>Daftar Work Order Aktif</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No. WO</th>
+                                <th>Unit ID</th>
+                                <th>Komponen</th>
+                                <th>Tindakan</th>
+                                <th>Aksi Reset</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#WO-2026-081</td>
+                                <td>DT-105</td>
+                                <td>Ban 29.5R25 (Pos 4)</td>
+                                <td>Penggantian Baru</td>
+                                <td><button class="btn btn-primary btn-reset" style="padding: 0.4rem 0.8rem;">Selesaikan & Reset</button></td>
+                            </tr>
+                            <tr>
+                                <td>#WO-2026-082</td>
+                                <td>EX-023</td>
+                                <td>Filter Hidrolik</td>
+                                <td>Pembersihan/Ganti</td>
+                                <td><button class="btn btn-primary btn-reset" style="padding: 0.4rem 0.8rem;">Selesaikan & Reset</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Form Input -->
+            <div class="glass-card">
+                <h3>Input Laporan (Mekanik)</h3>
+                <form style="margin-top: 1.5rem;" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label>Pilih No. Work Order</label>
+                        <select class="form-control">
+                            <option>#WO-2026-081 (DT-105)</option>
+                            <option>#WO-2026-082 (EX-023)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Hour Meter Selesai Dikerjakan</label>
+                        <input type="number" class="form-control" value="12460">
+                    </div>
+                    <div class="form-group">
+                        <label>Tindakan yang Dilakukan</label>
+                        <select class="form-control">
+                            <option>Ganti Komponen Baru</option>
+                            <option>Repair / Rekondisi</option>
+                            <option>Inspeksi Saja</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Catatan Teknis</label>
+                        <textarea class="form-control" rows="3">Ban lama pecah samping (sidewall cut).</textarea>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%;">Submit Laporan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
